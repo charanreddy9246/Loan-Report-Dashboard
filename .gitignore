@@ -1,0 +1,25 @@
+# Environment variables (Sensitive)
+.env
+
+# Node.js
+node_modules/
+dist/
+build/
+.DS_Store
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.venv/
+.env/
+
+# Temp uploads
+backend/uploads/
