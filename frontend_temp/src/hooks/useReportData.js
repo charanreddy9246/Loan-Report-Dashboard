@@ -1,8 +1,9 @@
 import { useState } from "react";
 import axios from "axios";
 
-// Use relative paths — Vite proxy forwards these to http://localhost:8000
-const API = axios.create({ baseURL: "/" });
+// Use environment variable for API URL (defaults to "/" for local proxy)
+const API_BASE_URL = import.meta.env.VITE_API_URL || "/";
+const API = axios.create({ baseURL: API_BASE_URL });
 
 export function useReportData() {
   const [sessionId, setSessionId]   = useState(null);
